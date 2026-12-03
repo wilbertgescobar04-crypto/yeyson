@@ -1,0 +1,402 @@
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Caveat:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 10px;
+  min-height: 100vh;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Fondo azul marino liso y plano sin gradientes */
+  background-color: #050f1e;
+  font-family: "Playfair Display", serif;
+  color: #1a2a3a;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+  user-select: auto;
+}
+
+/* Contenedor para la gráfica de bandas de rock al estilo de la imagen */
+.rock-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Estilo de texto integrado y difuminado imitando la imagen de referencia */
+.rock-name {
+  position: absolute;
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  color: rgba(144, 169, 195, 0.18);
+  font-size: 2.4rem;
+  white-space: nowrap;
+  letter-spacing: -1px;
+  text-shadow: 0 0 10px rgba(144, 169, 195, 0.1);
+}
+
+/* Modificación específica para simular los logos tipográficos reales de la imagen */
+.rn-beatles {
+  font-family: "Playfair Display", serif;
+  font-weight: 900;
+  font-size: 3rem;
+  letter-spacing: -2px;
+  text-transform: uppercase;
+}
+.rn-doors {
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 2.8rem;
+  letter-spacing: -3px;
+  text-transform: lowercase;
+}
+.rn-zeppelin {
+  font-family: "Arial Black", sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  transform: scaleY(1.3);
+}
+.rn-metallica {
+  font-family: "Impact", sans-serif;
+  font-style: italic;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+/* Símbolos wiccanos en blanco/plateado con resplandor neón suave */
+.rock-instrument {
+  position: absolute;
+  width: 4rem;
+  height: 4rem;
+  object-fit: contain;
+  filter: drop-shadow(0px 0px 12px rgba(255, 255, 255, 0.4))
+    drop-shadow(0px 0px 4px rgba(100, 150, 255, 0.5));
+  opacity: 0.7;
+}
+
+/* Distribución exacta basada en la imagen azul */
+.rn1 {
+  top: 3%;
+  left: 3%;
+} /* The Beatles */
+.rn2 {
+  top: 22%;
+  left: 12%;
+} /* Led Zeppelin */
+.rn3 {
+  top: 46%;
+  left: 4%;
+} /* The Doors */
+.rn4 {
+  top: 3%;
+  right: 4%;
+} /* Queen */
+.rn5 {
+  top: 25%;
+  right: 6%;
+} /* The Who */
+.rn6 {
+  top: 46%;
+  right: 12%;
+} /* Metallica */
+.rn7 {
+  top: 65%;
+  right: 4%;
+} /* The Who 2 */
+.rn8 {
+  top: 68%;
+  left: 10%;
+} /* Queen 2 */
+.rn9 {
+  bottom: 4%;
+  left: 4%;
+} /* Metallica 2 */
+.rn10 {
+  bottom: 4%;
+  right: 4%;
+} /* Pink Floyd */
+
+/* Posiciones de los instrumentos iluminados */
+.ri1 {
+  top: 11%;
+  left: 6%;
+} /* Guitarra eléctrica */
+.ri2 {
+  top: 12%;
+  right: 6%;
+} /* Batería */
+.ri3 {
+  bottom: 14%;
+  left: 6%;
+} /* Micrófono */
+.ri4 {
+  bottom: 13%;
+  right: 6%;
+} /* Teclado/Piano */
+.ri5 {
+  top: 36%;
+  left: 28%;
+} /* Rueda del año */
+.ri6 {
+  top: 36%;
+  right: 28%;
+} /* Anj */
+.ri7 {
+  top: 61%;
+  left: 5%;
+} /* Caldero */
+.ri8 {
+  top: 61%;
+  right: 5%;
+} /* Cáliz */
+.ri9 {
+  bottom: 32%;
+  left: 28%;
+} /* Athame */
+.ri10 {
+  bottom: 32%;
+  right: 28%;
+} /* Espiral */
+
+.main-wrapper {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* TÍTULO PRINCIPAL: Color elegante, metálico y con relieve */
+.main-event-title {
+  font-family: "Caveat", cursive;
+  font-size: 5vw;
+  max-size: 5rem;
+  margin: 0 0 5px 0;
+  font-weight: 400;
+  line-height: 1.1;
+  background: linear-gradient(
+    to bottom,
+    #fff1d0 0%,
+    #e3b754 25%,
+    #bd9233 50%,
+    #8a641a 80%,
+    #4d3407 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow:
+    1px 1px 0px rgba(184, 126, 19, 0.9),
+    2px 2px 0px rgba(54, 36, 4, 0.8),
+    3px 3px 2px rgba(0, 0, 0, 0.9),
+    0px 0px 25px rgba(227, 183, 84, 0.35);
+  transform: rotate(-1deg);
+}
+
+@media (min-width: 650px) {
+  .main-event-title {
+    font-size: 2.5rem;
+  }
+}
+
+.subtitle {
+  font-family: "Caveat", cursive;
+  font-size: 2.25rem;
+  margin: 0 0 35px 0;
+  background: linear-gradient(to bottom, #bb9515 0%, #b7a123 50%, #f0a500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.9));
+}
+
+.details-card {
+  background: rgba(8, 0, 0, 0.88);
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  width: 100%;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.photo-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.gallery-item {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border: 4px solid rgba(255, 255, 255, 0.9);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.02);
+}
+
+.outer-info-container {
+  width: 100%;
+  margin-bottom: 30px;
+  padding: 0 15px;
+}
+
+.info-section {
+  margin: 30px 0;
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: #f0f4f8;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.info-section strong {
+  display: block;
+  font-size: 1.55rem;
+  color: #ffd700;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.actions-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 0 10px;
+}
+
+.btn-custom {
+  display: inline-block;
+  padding: 16px 40px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.btn-location {
+  background-color: #2b3d5c;
+  box-shadow: 0 5px 15px rgba(43, 61, 92, 0.3);
+}
+
+.btn-location:hover {
+  background-color: #23324b;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(43, 61, 92, 0.4);
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+}
+
+.btn-whatsapp:hover {
+  background-color: #20ba5a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* Estilo del nuevo botón de regreso (Sofisticado y sutil) */
+.btn-back {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.8);
+  box-shadow: none;
+}
+
+.btn-back:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.8);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Optimización Responsiva Extrema para Smartphones */
+@media (max-width: 768px) {
+  .rock-background {
+    opacity: 0.6; /* Atenúa levemente los fondos en móvil para mejorar legibilidad */
+  }
+  .rock-name {
+    font-size: 1.4rem;
+  }
+  .rock-instrument {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+  .rn-beatles {
+    font-size: 1.8rem;
+  }
+  .rn-doors {
+    font-size: 1.6rem;
+  }
+  .rn-zeppelin {
+    font-size: 1.3rem;
+  }
+  .rn-metallica {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 30px 10px;
+  }
+  .details-card {
+    padding: 20px 15px;
+    margin-bottom: 25px;
+  }
+  .subtitle {
+    font-size: 2.8rem;
+    margin-bottom: 25px;
+  }
+  .gallery-item {
+    max-height: 400px;
+  }
+  .info-section {
+    font-size: 1.2rem;
+    margin: 22px 0;
+  }
+  .info-section strong {
+    font-size: 1.35rem;
+  }
+  .btn-custom {
+    padding: 14px 25px;
+    font-size: 1.1rem;
+  }
+  /* Oculta un par de elementos del fondo repetidos solo en pantallas muy pequeñas para evitar ruido visual */
+  .rn7,
+  .rn8 {
+    display: none;
+  }
+}

@@ -1,0 +1,26 @@
+/* Configuración base del cuerpo con un azul marino bastante más oscuro y sólido */
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #061322; /* Azul marino oscuro profundo */
+  font-family: "Playfair Display", serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.15) translate(2px, 2px);
+  }
+  100% {
+    transform: scale(1) translate(0, 0);
+  }
+}
