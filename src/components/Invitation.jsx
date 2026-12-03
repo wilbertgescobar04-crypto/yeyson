@@ -79,6 +79,22 @@ const Invitation = () => {
             >
               <source src="/bg4.mp4" type="video/mp4" />
             </video>
+            <video
+              className="gallery-item"
+              controls
+              playsInline
+              preload="metadata"
+            >
+              <source src="/bg5.mp4" type="video/mp4" />
+            </video>
+            <video
+              className="gallery-item"
+              controls
+              playsInline
+              preload="metadata"
+            >
+              <source src="/bg6.mp4" type="video/mp4" />
+            </video>
           </div>
         </div>
 

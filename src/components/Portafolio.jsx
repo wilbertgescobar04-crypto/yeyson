@@ -12,7 +12,7 @@ const Portafolio = () => {
 
         <div>
           <div className="crystal-ball" aria-hidden="true">
-            <img className="crystal-ball-art" src="/bola-cristal.png" alt="" />
+            <img className="crystal-ball-art" src="/portada.png" alt="" />
           </div>
 
           <div className="click-instruction">
